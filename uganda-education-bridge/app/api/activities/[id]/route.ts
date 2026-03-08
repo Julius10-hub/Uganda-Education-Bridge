@@ -1,0 +1,65 @@
+import type { NextRequest } from "next/server"
+import { NextResponse } from "next/server"
+
+// PHP Backend URL - Update this to your PHP server URL
+const PHP_API_URL = process.env.PHP_API_URL || 'http://localhost:8000/api'
+
+async function callPHP(endpoint: string, method: string, body?: object) {
+  const response = await fetch(`${PHP_API_URL}/activities/index.php${endpoint}`, {
+    method,
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: body ? JSON.stringify(body) : undefined,
+  })
+  
+  if (!response.ok) {
+    const error = await response.json().catch(() => ({ error: 'Failed to call PHP API' }))
+    throw new Error(error.error || 'PHP API error')
+  }
+  
+  return response.json()
+}
+
+export async function GET(
+  request: NextRequest,
+  { params }: { params: Promise<{ id: string }> }
+) {
+  try {
+    const { id } = await params
+    const data = await callPHP(`?id=${id}`, 'GET')
+    return NextResponse.json(data)
+  } catch (error: unknown) {
+    const msg = error instanceof Error ? error.message : 'Unknown error'
+    return NextResponse.json({ error: msg }, { status: 500 })
+  }
+}
+
+export async function PUT(
+  request: NextRequest,
+  { params }: { params: Promise<{ id: string }> }
+) {
+  try {
+    const { id } = await params
+    const body = await request.json()
+    const data = await callPHP(`?id=${id}`, 'PUT', body)
+    return NextResponse.json(data)
+  } catch (error: unknown) {
+    const msg = error instanceof Error ? error.message : 'Unknown error'
+    return NextResponse.json({ error: msg }, { status: 500 })
+  }
+}
+
+export async function DELETE(
+  request: NextRequest,
+  { params }: { params: Promise<{ id: string }> }
+) {
+  try {
+    const { id } = await params
+    const data = await callPHP(`?id=${id}`, 'DELETE')
+    return NextResponse.json(data)
+  } catch (error: unknown) {
+    const msg = error instanceof Error ? error.message : 'Unknown error'
+    return NextResponse.json({ error: msg }, { status: 500 })
+  }
+}

@@ -1,0 +1,25 @@
+# Uganda Education Bridge - PHP Backend URL Rewriting
+# This allows clean URLs like /api/schools instead of /api/schools/index.php
+
+# Enable RewriteEngine
+RewriteEngine On
+
+# If the request is for a real file or directory, serve it directly
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Rewrite API requests
+# /api/schools -> /api/schools/index.php
+# /api/schools?id=1 -> /api/schools/index.php?id=1
+RewriteRule ^api/([^/]+)/?$ api/$1/index.php [L,QSA]
+RewriteRule ^api/([^/]+)/([^/]+)/?$ api/$1/$2/index.php [L,QSA]
+
+# If the request is for setup.php, allow it
+RewriteCond %{REQUEST_URI} ^/setup\.php$ [OR]
+RewriteCond %{REQUEST_URI} ^/config\.php$
+RewriteRule ^ - [L]
+
+# For everything else, try to find a matching PHP file
+RewriteCond %{REQUEST_URI} !-f
+RewriteCond %{REQUEST_URI} !-d
+RewriteRule ^(.*)$ $1.php [L,QSA]

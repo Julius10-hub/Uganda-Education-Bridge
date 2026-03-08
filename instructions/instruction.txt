@@ -1,0 +1,724 @@
+Below is a **complete UI/UX design blueprint** for **Uganda Education Bridge**.
+This focuses on **how every page should look and behave**, inspired by modern websites such as **Apple**, **Google**, **SpaceX**, and **Samsung**—clean layouts, motion, strong typography, and intuitive navigation.
+
+---
+
+# Uganda Education Bridge
+
+# Full UI/UX Design Blueprint
+
+Goal of the UI:
+
+* simple navigation
+* modern look
+* mobile-first design
+* high performance
+* visually engaging
+
+Users:
+
+* Students
+* Parents
+* Teachers
+* Schools
+* Employers
+* Education Agents
+
+---
+
+# 1. Global Design System
+
+Before designing pages, define **global UI rules**.
+
+## Color System
+
+Primary Colors:
+
+Dark Blue
+`#0A1F44`
+
+Gold
+`#C9A227`
+
+Green
+`#0F7A4F`
+
+White
+`#FFFFFF`
+
+Accent:
+
+Light Gray
+`#F5F7FA`
+
+Usage:
+
+* Dark blue → navigation + footer
+* Gold → buttons + highlights
+* Green → success elements
+* White → background
+
+---
+
+## Typography
+
+Headings
+**Montserrat**
+
+Body Text
+**Roboto**
+
+Hierarchy:
+
+H1 — 48px
+H2 — 36px
+H3 — 24px
+Body — 16px
+Caption — 12px
+
+---
+
+## UI Components
+
+Reusable components:
+
+* Navbar
+* Hero section
+* Cards
+* Buttons
+* Search bar
+* Filters
+* Modal windows
+* Data tables
+* Charts
+
+---
+
+# 2. Main Navigation Structure
+
+Top navigation bar appears on **every page**.
+
+Layout:
+
+```
+Logo | Schools | Bursaries | Market | Jobs | Activities | Past Papers | Agents | About | Login
+```
+
+Right side:
+
+```
+Search Icon
+User Account
+```
+
+Mobile navigation:
+
+Hamburger menu.
+
+---
+
+# 3. Homepage Design
+
+The homepage should feel **premium and cinematic**.
+
+Layout structure:
+
+```
+Hero Section
+Featured School
+Bursaries
+Schools Directory
+Education Market
+Activities
+Jobs
+Statistics
+Partners
+Footer
+```
+
+---
+
+## Hero Section
+
+Full-width hero video.
+
+Text overlay:
+
+```
+Connecting Uganda’s Education
+Schools • Opportunities • Innovation
+```
+
+Buttons:
+
+```
+Explore Schools
+Find Bursaries
+```
+
+Animation:
+
+Scroll indicator.
+
+---
+
+## Featured School Section
+
+Card layout.
+
+Example card:
+
+```
+[School Image]
+
+St. Mary's Secondary School
+Location: Kampala
+
+★★★★☆
+
+[View School]
+```
+
+Only one **featured school of the week**.
+
+---
+
+## Bursaries Section
+
+Grid layout.
+
+Example:
+
+```
+STEM Scholarship
+Sponsor: Ministry of Education
+
+Amount: UGX 2,000,000
+
+Deadline: Aug 30
+
+[Apply]
+```
+
+Button:
+
+```
+View All Bursaries
+```
+
+---
+
+## Schools Directory Preview
+
+Carousel of school cards.
+
+Each card shows:
+
+* image
+* name
+* category
+* district
+* rating
+
+---
+
+## Market Preview
+
+Product cards.
+
+Example:
+
+```
+Math Textbook S4
+
+UGX 25,000
+
+Seller: John
+
+[Contact Seller]
+```
+
+---
+
+## Activities Section
+
+Event cards.
+
+Example:
+
+```
+National Science Fair
+
+Date: Sept 20
+Location: Kampala
+
+[View Event]
+```
+
+---
+
+## Jobs Section
+
+Job cards.
+
+Example:
+
+```
+Physics Teacher
+
+School: Kampala High
+
+Deadline: Aug 15
+
+[Apply]
+```
+
+---
+
+## Statistics Section
+
+Animated counters.
+
+Example:
+
+```
+120 Schools
+45 Jobs
+30 Events
+6000 Students
+```
+
+---
+
+## Partners Section
+
+Scrolling logo strip.
+
+Partners:
+
+* schools
+* NGOs
+* education organizations
+
+---
+
+# 4. Schools Page UI
+
+This page lists **all schools in Uganda**.
+
+Top area:
+
+Search bar.
+
+Filters:
+
+```
+Category
+District
+Rating
+Featured
+```
+
+---
+
+## School Card Design
+
+Card layout:
+
+```
+[School Image]
+
+School Name
+Category
+District
+
+★★★★☆
+
+[View Profile]
+```
+
+---
+
+# 5. School Profile Page
+
+Detailed school information.
+
+Layout:
+
+```
+School Header
+Gallery
+Videos
+Description
+Facilities
+Contact
+Map Location
+Reviews
+```
+
+---
+
+## Header
+
+Large banner image.
+
+School name overlay.
+
+Example:
+
+```
+St. Mary's Secondary School
+Kampala
+★★★★☆
+```
+
+---
+
+## Gallery
+
+Grid of images.
+
+Lightbox viewer.
+
+---
+
+## Videos
+
+Embedded videos.
+
+Examples:
+
+* school tour
+* activities
+* campus life
+
+---
+
+## Map
+
+Interactive map showing school location.
+
+---
+
+# 6. Bursaries Page UI
+
+Top area:
+
+Search bar.
+
+Filters:
+
+```
+Education Level
+Sponsor
+Deadline
+```
+
+---
+
+## Bursary Cards
+
+Layout:
+
+```
+[Scholarship Icon]
+
+STEM Scholarship
+
+Sponsor: Ministry of Education
+Amount: UGX 2,000,000
+Deadline: Aug 30
+
+[Apply]
+```
+
+---
+
+# 7. Market Page UI
+
+Marketplace grid.
+
+Top:
+
+Search bar.
+
+Filters:
+
+```
+Category
+Price
+Location
+```
+
+---
+
+## Product Card
+
+```
+[Product Image]
+
+Mathematics Textbook S4
+
+Price: UGX 25,000
+Location: Kampala
+
+[Contact Seller]
+```
+
+---
+
+# 8. Jobs Page UI
+
+Job listing cards.
+
+Example:
+
+```
+Physics Teacher
+
+School: Kampala High
+Location: Kampala
+Deadline: Aug 15
+
+[Apply]
+```
+
+---
+
+# 9. Activities Page UI
+
+Calendar + event cards.
+
+Top:
+
+FullCalendar view.
+
+Below:
+
+Event list.
+
+---
+
+# 10. Past Papers Page UI
+
+Filters:
+
+```
+Level
+Subject
+Year
+```
+
+Paper cards:
+
+```
+Subject: Mathematics
+Year: 2022
+
+[Download PDF]
+```
+
+---
+
+# 11. Agents Page UI
+
+Agent cards.
+
+Example:
+
+```
+[Agent Photo]
+
+Global Education Agents
+
+Location: Kampala
+Contact: +256....
+
+[View Profile]
+```
+
+---
+
+# 12. Suggestion Box UI
+
+Simple feedback page.
+
+Form fields:
+
+```
+Name
+Email
+Message
+```
+
+Button:
+
+```
+Submit Suggestion
+```
+
+---
+
+# 13. Admin Dashboard UI
+
+Admin panel layout:
+
+Sidebar navigation.
+
+```
+Dashboard
+Schools
+Bursaries
+Market
+Jobs
+Activities
+Past Papers
+Agents
+Suggestions
+Analytics
+```
+
+---
+
+## Dashboard Home
+
+Widgets:
+
+```
+Total Schools
+Total Jobs
+Total Events
+Total Users
+```
+
+Charts:
+
+* schools per category
+* job posts per month
+* platform traffic
+
+---
+
+# 14. Mobile UI Design
+
+Mobile-first approach.
+
+Changes:
+
+* stacked cards
+* collapsible filters
+* bottom navigation
+
+Mobile menu:
+
+```
+Home
+Schools
+Bursaries
+Market
+Jobs
+Profile
+```
+
+---
+
+# 15. UX Improvements
+
+Important UX practices:
+
+### Fast search
+
+Instant results.
+
+### Smart filters
+
+Quick filtering.
+
+### Clear CTAs
+
+Buttons easy to find.
+
+### Simple navigation
+
+Maximum 2–3 clicks to reach content.
+
+---
+
+# 16. Motion Design
+
+Add subtle animations.
+
+Examples:
+
+* cards fade in
+* buttons hover glow
+* smooth page transitions
+
+Libraries:
+
+* Framer Motion
+* GSAP
+
+---
+
+# 17. Accessibility
+
+Support:
+
+* keyboard navigation
+* screen readers
+* high contrast colors
+
+---
+
+# 18. Performance
+
+Optimizations:
+
+* lazy load images
+* compressed videos
+* CDN delivery
+
+---
+
+# Final Experience Vision
+
+Uganda Education Bridge should feel like:
+
+* the **Google of education search**
+* the **LinkedIn of schools and jobs**
+* the **Amazon of education resources**
+
+All in one platform.
+
+------------------------------------------------
+SIDEBAR | DASHBOARD CONTENT
+------------------------------------------------
+
+SIDEBAR
+------------------------------------------------
+Dashboard
+Schools
+Activities
+Jobs
+Past Papers
+Agents
+Suggestions
+Logout
+------------------------------------------------
+
+DASHBOARD CONTENT
+------------------------------------------------
+
+Statistics cards
+
+Schools | Jobs | Events | Agents
+
+------------------------------------------------
+
+GRAPH SECTION
+
+Bar chart
+Pie chart
+
+------------------------------------------------

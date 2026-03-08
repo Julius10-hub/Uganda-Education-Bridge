@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Setup Uganda Education Bridge Project",
+			"type": "shell",
+			"command": "cd \"c:\\Users\\MIREMBE COMPUTERS\\Desktop\\Uganda Education Bridge\" && npx create-next-app@latest uganda-education-bridge --typescript --tailwind --eslint -e",
+			"group": "build"
+		}
+	]
+}
